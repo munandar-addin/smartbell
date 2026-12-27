@@ -1,0 +1,15 @@
+# Dependensi & hasil build (tidak perlu di-push)
+node_modules/
+src-tauri/target/
+src-tauri/gen/
+
+# Konfigurasi & skill lokal (tidak dibutuhkan saat build di GitHub)
+.agents/
+AGENTS.md
+
+# File sementara, log, dan database lokal
+*.log
+*.db
+*.db-shm
+*.db-wal
+.DS_Store

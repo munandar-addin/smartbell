@@ -1,0 +1,14 @@
+{
+  "name": "smartbell",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SmartBell & Live Paging System - Desktop Audio Engine & Embedded Web Server",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
