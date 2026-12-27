@@ -1,7 +1,7 @@
 [package]
 name = "smartbell"
 version = "1.0.0"
-description = "SmartBell & Live Paging System"
+description = "SmartBell Live Paging System"
 authors = ["SmartBell Team"]
 edition = "2021"
 

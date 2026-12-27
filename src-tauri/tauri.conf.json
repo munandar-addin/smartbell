@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "SmartBell & Live Paging",
+  "productName": "SmartBell Live Paging",
   "version": "1.0.0",
   "identifier": "id.smartbell.desktop",
   "build": {
